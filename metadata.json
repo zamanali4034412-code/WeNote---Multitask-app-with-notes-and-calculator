@@ -1,0 +1,7 @@
+{
+  "name": "WeNote",
+  "description": "A multi-tool application featuring a note-taking app, a compass, a calculator, and a currency converter powered by Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
